@@ -1,6 +1,6 @@
 #!/bin/bash
 
-target_url="http://varitywire.com/api/admin/dashboard"
+target_url="http://admin.vmccsit.in/api/admin/signup"
 
 echo "===== TEST 1: No Token (Baseline) ====="
 curl -s -o /dev/null -w "Status: %{http_code}\n" "$target_url"

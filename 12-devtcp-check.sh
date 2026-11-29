@@ -1,9 +1,9 @@
 #!/bin/bash
 
-host="127.0.0.1"
+host="https://nexorbite.com"
 
 
-check_ports=(21 80 443 8080 3306)
+check_ports=(21 80 443 8080 3306 3000)
 
 for i in "${check_ports[@]}"; do
 

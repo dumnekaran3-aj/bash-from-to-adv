@@ -6,9 +6,13 @@ THRESHOLD=5
 TIME_WINDOW="5 minutes ago"
 ALERT_LOG="suspicious_ips.log"
 
+
 declare -A ip_count
 
-logput=$(journalctl -u ssh --since "$TIME_WINDOW" --no-pager | grep -i "Failed password")
+
+SSH_LOG="$PREFIX/var/log/sshd.log"
+logput=$(grep -i "Failed password" "$SSH_LOG" 2>/dev/null)
+
 
 if [ -n "$logput" ]; then
 
