@@ -19,6 +19,8 @@ def rate_limit():
 
 
             status = res.status_code
+            body = res.text
+            print(body)
             statusbox.append(status)
 
             print(f"Request {rate} | Status: {status}")
