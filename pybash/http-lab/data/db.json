@@ -76,6 +76,13 @@
       "email": "testuser1@lab.com",
       "password": "$2b$12$iB3n0/8/fNA1vgoUEBzV6uWjDINZN84qRcMUfmzX2kl4SKgKJ8mJm",
       "createdAt": "2026-11-29T08:59:33.622Z"
+    },
+    {
+      "id": "1796382737529",
+      "username": "karan",
+      "email": "bob@acme.test",
+      "password": "$2b$12$0ycyPWLQxvHuD5f9SdXmCe0IGX9AdHh.XQvCDDMZoXfuQpXvU5XEO",
+      "createdAt": "2026-12-04T11:12:17.530Z"
     }
   ]
 }

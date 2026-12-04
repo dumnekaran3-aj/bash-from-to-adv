@@ -191,6 +191,29 @@ async function getUserById(req, res) {
     return res.status(200).json({ success: true, user: safeUser });
 }
 
+async function updateBio(req, res) {
+    const { bio } = req.body;
+
+    try {
+        const db = await readDB();
+
+        const user = db.users.find(u => u.id === req.user.id);
+
+        if (!user) {
+            return res.status(404).json({ success: false, message: "User not found" });
+        }
+
+        user.bio = bio;
+
+        await writeDB(db);
+
+        return res.status(200).json({ success: true, message: "Bio updated", bio: user.bio });
+
+    } catch (err) {
+        return res.status(500).json({ success: false, message: "Something went wrong" });
+    }
+}
+
 module.exports = {
-    signup,signin,getMe,getUserById
+    signup,signin,getMe,getUserById, updateBio
 };
