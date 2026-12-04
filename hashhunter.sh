@@ -1,11 +1,10 @@
 #!/bin/bash
 
 
-read -p "enter tagert :-" target
+read -p "if u use this tool :: y/n :: "
 
-trace=$(ping $"target")
+ip=$(ifconfig)
 
-ping -c 1 "$target" | grep -oP '(?<=PING )[^ ]+ \([0-9.]+\)'
+fil=$(echo "$ip" | grep -iE "inet")
 
-
-
+echo "$fil"
