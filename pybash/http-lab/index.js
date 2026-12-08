@@ -15,7 +15,7 @@ if (!process.env.JWT_SECRET) {
 
 // Global middleware
 app.use(express.json());
-
+app.use(express.static(__dirname));
 // Health API
 app.get("/health", (req, res) => {
     res.status(200).json({

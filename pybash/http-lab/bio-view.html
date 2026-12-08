@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bio Viewer</title>
+</head>
+<body>
+    <h2>User Profile</h2>
+    <div id="bio-container">Loading...</div>
+
+    <script>
+        fetch("http://localhost:8000/api/auth/user/1796382737529")
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById("bio-container").innerHTML = data.user.bio;
+            })
+            .catch(err => {
+                document.getElementById("bio-container").innerText = "Error: " + err;
+            });
+    </script>
+</body>
+</html>
+
