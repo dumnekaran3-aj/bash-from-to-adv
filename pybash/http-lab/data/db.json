@@ -83,7 +83,7 @@
       "email": "bob@acme.test",
       "password": "$2b$12$0ycyPWLQxvHuD5f9SdXmCe0IGX9AdHh.XQvCDDMZoXfuQpXvU5XEO",
       "createdAt": "2026-12-04T11:12:17.530Z",
-      "bio": "<img src=x onerror=\"alert('server was hacked by xss by chokey')\">"
+      "bio": "<h1>HACKED BY HTML INJECTION</h1>"
     }
   ]
 }

@@ -7,7 +7,8 @@ const {
     signin,
     getMe,
     getUserById,
-    updateBio
+    updateBio,
+     search
 } = require("../controllers/auth.controller");
 
 const authMiddleware = require("../middleware/auth.middleware");
@@ -17,5 +18,5 @@ router.post("/signin", signin);
 router.get("/me", authMiddleware, getMe);
 router.get("/user/:id", getUserById);
 router.post("/bio", authMiddleware, updateBio);
-
+router.get("/search", search);
 module.exports = router;

@@ -214,6 +214,13 @@ async function updateBio(req, res) {
     }
 }
 
+
+function search(req, res) {
+    const query = req.query.q;
+    res.send(`<h2>No results found for: ${query}</h2>`);
+}
+
+
 module.exports = {
-    signup,signin,getMe,getUserById, updateBio
+    signup,signin,getMe,getUserById, updateBio,search
 };
