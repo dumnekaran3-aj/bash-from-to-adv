@@ -36,6 +36,10 @@ def test_reflected(url,payload,header)
            res =  requests.get(f"{base_url}/api/auth/search", params={"q": p["pay"]})
            
 
-           if p["pay"] == res.text:
+           if p["pay"] in res.text:
               
+              print("vulnarablr")
+   
+           else:
+               print("not vulna ..")
 
