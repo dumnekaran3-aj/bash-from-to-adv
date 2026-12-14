@@ -1,5 +1,5 @@
 const jwt = require("jsonwebtoken");
-
+const escapeHtml = require("escape-html");
 const bcrypt = require("bcryptjs");
 const { readDB, writeDB } = require("../utils/jsonStore");
 
@@ -203,8 +203,7 @@ async function updateBio(req, res) {
             return res.status(404).json({ success: false, message: "User not found" });
         }
 
-        user.bio = bio;
-
+        user.bio = escapeHtml(bio);
         await writeDB(db);
 
         return res.status(200).json({ success: true, message: "Bio updated", bio: user.bio });
@@ -221,6 +220,32 @@ function search(req, res) {
 }
 
 
+async function setAvatar(req, res) {
+    
+     
+    const { imgurl } = req.body;
+
+    try {
+       const parseurl = new url(imgurl);
+
+     console.log(parseurl)
+
+        const fetchResponse = await fetch(imgurl);
+        const data = await fetchResponse.text();
+
+        return res.status(200).json({
+            success: true,
+            fetchedStatus: fetchResponse.status,
+            preview: data.substring(0, 200)
+        });
+    } catch (err) {
+        return res.status(500).json({ success: false, message: "Fetch failed", error: err.message });
+    }
+}
+
+
 module.exports = {
-    signup,signin,getMe,getUserById, updateBio,search
+    signup,signin,getMe,
+    getUserById, updateBio,
+   search,setAvatar
 };
