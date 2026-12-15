@@ -110,16 +110,14 @@ async function signin(req, res) {
 
         // Generate JWT
         const token = jwt.sign(
-            {
-                id: user.id,
-                email: user.email
-            },
-            process.env.JWT_SECRET,
-            {
-                expiresIn: "1h"
-            }
-        );
-
+    {
+        id: user.id,
+        email: user.email,
+        role: user.role
+    },
+    process.env.JWT_SECRET,
+    { expiresIn: "1h" }
+);
         // Remove password from response
         const { password: savedPassword, ...safeUser } = user;
 
@@ -226,10 +224,10 @@ async function setAvatar(req, res) {
     const { imgurl } = req.body;
 
     try {
-       const parseurl = new url(imgurl);
 
-     console.log(parseurl)
-
+     const parsedUrl = new URL(imgurl);
+      
+        console.log(parsedUrl)
         const fetchResponse = await fetch(imgurl);
         const data = await fetchResponse.text();
 
@@ -242,10 +240,14 @@ async function setAvatar(req, res) {
         return res.status(500).json({ success: false, message: "Fetch failed", error: err.message });
     }
 }
-
+async function getAllUsers(req, res) {
+    const db = await readDB();
+    const safeUsers = db.users.map(({ password, ...rest }) => rest);
+    return res.status(200).json({ success: true, users: safeUsers });
+}
 
 module.exports = {
     signup,signin,getMe,
     getUserById, updateBio,
-   search,setAvatar
+   search,setAvatar,getAllUsers
 };
