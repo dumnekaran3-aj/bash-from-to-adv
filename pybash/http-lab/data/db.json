@@ -5,77 +5,88 @@
       "username": "user1",
       "email": "user1@test.com",
       "password": "$2b$12$MTRl5P4YlQ4vSr9AJVP1qO1Mqi/jDvPFjpanY0Ls.n1F7GjS4Vg5O",
-      "createdAt": "2026-11-15T08:16:15.178Z"
+      "createdAt": "2026-11-15T08:16:15.178Z",
+      "role": "client"
     },
     {
       "id": "1794730576643",
       "username": "user2",
       "email": "user2@test.com",
       "password": "$2b$12$Aul/qP5/dz/lE0pDphgibeuswP55AskGySWXJzLWbGgP8NlOxpYTq",
-      "createdAt": "2026-11-15T08:16:16.644Z"
+      "createdAt": "2026-11-15T08:16:16.644Z",
+      "role": "client"
     },
     {
       "id": "1794730577913",
       "username": "user3",
       "email": "user3@test.com",
       "password": "$2b$12$3m2tPKHCOYqalmFf6742Ee0DVPegHt0ECfQuh.szq2VBSUyi55Jvi",
-      "createdAt": "2026-11-15T08:16:17.913Z"
+      "createdAt": "2026-11-15T08:16:17.913Z",
+      "role": "client"
     },
     {
       "id": "1794730579195",
       "username": "user4",
       "email": "user4@test.com",
       "password": "$2b$12$R5jIw2Fdt2fecFvgYoH74.qlG0wgcAfFEZKrB4QbDWWBN1M6bpNFy",
-      "createdAt": "2026-11-15T08:16:19.195Z"
+      "createdAt": "2026-11-15T08:16:19.195Z",
+      "role": "client"
     },
     {
       "id": "1794730580469",
       "username": "user5",
       "email": "user5@test.com",
       "password": "$2b$12$GEqsYSznzny3LfoAp1plHew/WppNHnxBKNTx1FgiiKYsHvGQx37UW",
-      "createdAt": "2026-11-15T08:16:20.470Z"
+      "createdAt": "2026-11-15T08:16:20.470Z",
+      "role": "client"
     },
     {
       "id": "1794730644345",
       "username": "user6",
       "email": "user6@test.com",
       "password": "$2b$12$nE2kZIRFylBdeWTjKl7ZBu/fG/0aHFq/B9QqW3ZuLNeJ/j3waqHnO",
-      "createdAt": "2026-11-15T08:17:24.345Z"
+      "createdAt": "2026-11-15T08:17:24.345Z",
+      "role": "client"
     },
     {
       "id": "1794730645655",
       "username": "user7",
       "email": "user7@test.com",
       "password": "$2b$12$m6zYcdgZdQmPRGjQhpAdvuV3Hzw3OROrVzznesUZ.fdpEKXNajiam",
-      "createdAt": "2026-11-15T08:17:25.655Z"
+      "createdAt": "2026-11-15T08:17:25.655Z",
+      "role": "client"
     },
     {
       "id": "1794730647010",
       "username": "user8",
       "email": "user8@test.com",
       "password": "$2b$12$AbVbQ.hUoduUAZ/z.vJfyey.ATbmzBCluJ9Hc0Rd8a.CVyUtY9Mzm",
-      "createdAt": "2026-11-15T08:17:27.010Z"
+      "createdAt": "2026-11-15T08:17:27.010Z",
+      "role": "client"
     },
     {
       "id": "1794730648341",
       "username": "user9",
       "email": "user9@test.com",
       "password": "$2b$12$nLCMvfzIkvZDCljL0/End.ZsHQdgItIe9Eq2xplrM/TJ1zuWmflCq",
-      "createdAt": "2026-11-15T08:17:28.341Z"
+      "createdAt": "2026-11-15T08:17:28.341Z",
+      "role": "client"
     },
     {
       "id": "1794730649699",
       "username": "user10",
       "email": "user10@test.com",
       "password": "$2b$12$sZwepHogYxO8CqE.j8Q.OubX44diI7N3aeohDUDZk8Bb2Rl3.usQ2",
-      "createdAt": "2026-11-15T08:17:29.699Z"
+      "createdAt": "2026-11-15T08:17:29.699Z",
+      "role": "client"
     },
     {
       "id": "1795942773621",
       "username": "testuser1",
       "email": "testuser1@lab.com",
       "password": "$2b$12$iB3n0/8/fNA1vgoUEBzV6uWjDINZN84qRcMUfmzX2kl4SKgKJ8mJm",
-      "createdAt": "2026-11-29T08:59:33.622Z"
+      "createdAt": "2026-11-29T08:59:33.622Z",
+      "role": "client"
     },
     {
       "id": "1796382737529",
@@ -83,7 +94,15 @@
       "email": "bob@acme.test",
       "password": "$2b$12$0ycyPWLQxvHuD5f9SdXmCe0IGX9AdHh.XQvCDDMZoXfuQpXvU5XEO",
       "createdAt": "2026-12-04T11:12:17.530Z",
-      "bio": "&lt;img src=x onerror=&quot;alert(&#39;server was hacked by xss by chokey&#39;)&quot;&gt;"
+      "bio": "&lt;img src=x onerror=&quot;alert(&#39;server was hacked by xss by chokey&#39;)&quot;&gt;",
+      "role": "admin"
+    },
+    {
+      "id": "1797327885441",
+      "username": "attacker1",
+      "email": "attacker1@test.com",
+      "password": "$2b$12$omu4iV78/tnXfAaVwvOBleDCY2qCYxU.XBlXfMGapVjClUCVYEcW2",
+      "createdAt": "2026-12-15T09:44:45.446Z"
     }
   ]
 }
