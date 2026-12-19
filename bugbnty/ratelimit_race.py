@@ -1,12 +1,14 @@
 
 
+
 import requests
 from concurrent.futures import ThreadPoolExecutor
 
 base = input("inter a url with endpoint ::")
 email = input("inter a email :: ")
 worker = int(input("how much worker thread ::; "))
-def resend_otp(base,email,worker):
+
+def resend_otp(base,email):
 
     res = requests.post(
           f"{base}",
@@ -17,8 +19,8 @@ def resend_otp(base,email,worker):
     body = res.text
 
     print(status,body)
-    
-result = resend_otp(base,email,worker)
+
+    return status
 
 with ThreadPoolExecutor(max_workers=worker) as ex:
 
@@ -29,5 +31,5 @@ with ThreadPoolExecutor(max_workers=worker) as ex:
 
         if R == 200:
 
-           print(f"status is {status}\n result is {R}")
-       
+           print(f"status is {R}\n result is {R}")
+
